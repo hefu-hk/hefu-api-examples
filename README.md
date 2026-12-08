@@ -13,6 +13,11 @@
 
 > **Billing notice:** the examples make real API requests and can incur charges. The Python and Node.js quickstarts make one chat request. Check the current model rate before running them, and never run multimodal or fallback loops as unattended tests.
 
+## Mirrors
+
+- GitHub (primary): https://github.com/hefu-hk/hefu-api-examples
+- Gitee (China mirror): https://gitee.com/hefu-oss/hefu-api-examples — 国内访问更快，内容同步。
+
 ## Quick start
 
 ### 1. Clone the repository
