@@ -10,6 +10,7 @@
 - **Authentication:** `Authorization: Bearer <your API key>` for your own account, or an OAuth user token for app integration
 - **Current model IDs:** [live model catalog](https://hefu.hk/models?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=readme-models)
 - **Contract:** [developer documentation](https://hefu.hk/docs?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=readme-docs) and [OpenAPI specification](https://hefu.hk/openapi.yaml?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=readme-openapi)
+- **Two-line migration:** [see the OpenAI-compatible diff & get a key](https://blog.hefu.hk/en/developers?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=readme-developers) — change `base_url` and `api_key`, keep your existing SDK workflow, and sign in with Google.
 
 > **Billing notice:** the examples make real API requests and can incur charges. The Python and Node.js quickstarts make one chat request. Check the current model rate before running them, and never run multimodal or fallback loops as unattended tests.
 
@@ -29,7 +30,7 @@ cd hefu-api-examples
 
 ### 2. Get access and choose a model
 
-[Sign up for HeFu](https://hefu.hk/login?mode=register&ref=Q8E2RWHR&utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=readme-signup), create an API key in the console, and copy an exact model ID from the [live catalog](https://hefu.hk/models?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=quickstart-models). The catalog is authoritative when an example's default model is no longer available.
+Prefer a guided start? Open the [developer quickstart](https://blog.hefu.hk/en/developers?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=quickstart-developers) for the two-line SDK migration diff, then [sign up for HeFu](https://hefu.hk/login?mode=register&ref=Q8E2RWHR&utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=readme-signup), create an API key in the console, and copy an exact model ID from the [live catalog](https://hefu.hk/models?utm_source=github&utm_medium=referral&utm_campaign=hefu-api-examples&utm_content=quickstart-models). The catalog is authoritative when an example's default model is no longer available.
 
 ```bash
 export HEFU_API_KEY="sk-hefu-..."
